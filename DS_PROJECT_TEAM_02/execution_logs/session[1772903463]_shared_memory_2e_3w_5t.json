@@ -1,0 +1,233 @@
+{
+  "session_id": "1772903463",
+  "model": "Shared Memory Model",
+  "timestamp": "2026-03-07T22:41:03+05:30",
+  "config": {
+    "NumEdgeNodes": 2,
+    "NumTasksEach": 5,
+    "NumFogWorkers": 3,
+    "FogHost": "localhost",
+    "FogPort": 8081,
+    "AggregatorHost": "localhost",
+    "AggregatorPort": 8082,
+    "RedisAddr": "localhost:6379",
+    "Verbose": false,
+    "BaseSeed": 1772903461249674900,
+    "FaultInjectionRate": 0.15
+  },
+  "metrics": {
+    "TotalTasks": 10,
+    "CompletedTasks": 8,
+    "ErrorTasks": 2,
+    "ErrorRate": 20,
+    "ErrorBreakdown": {
+      "Lost Task Error": 1,
+      "Race Condition Error": 1
+    },
+    "TotalDuration": 0,
+    "AvgProcessingTime": 0,
+    "AvgLatency": 1001850,
+    "Throughput": 354.12332344739053,
+    "MinLatency": 0,
+    "MaxLatency": 7433100,
+    "TotalWallClockTime": 22591000
+  },
+  "results": [
+    {
+      "task_id": "edge-1-task-0",
+      "task_type": "max",
+      "list_payload": [
+        95,
+        30,
+        4,
+        92,
+        60
+      ],
+      "int_result": 95,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4086958+05:30",
+      "end_time": "2026-03-07T22:41:03.4086958+05:30",
+      "latency": 617100,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-0",
+      "task_type": "sort",
+      "list_payload": [
+        27,
+        12,
+        -43,
+        -86,
+        26,
+        -3
+      ],
+      "list_result": [
+        -86,
+        -43,
+        -3,
+        12,
+        26,
+        27
+      ],
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4094831+05:30",
+      "end_time": "2026-03-07T22:41:03.4094831+05:30",
+      "latency": 787300,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-1",
+      "task_type": "sort",
+      "list_payload": [
+        -4,
+        -56,
+        -11,
+        -23,
+        5,
+        -46,
+        69,
+        -20,
+        46,
+        30
+      ],
+      "list_result": [
+        -56,
+        -46,
+        -23,
+        -20,
+        -11,
+        -4,
+        5,
+        30,
+        46,
+        69
+      ],
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4094831+05:30",
+      "end_time": "2026-03-07T22:41:03.4094831+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-2",
+      "task_type": "max",
+      "list_payload": [
+        20,
+        -75,
+        -10,
+        22,
+        27,
+        -87,
+        -82,
+        -73,
+        -81
+      ],
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4113759+05:30",
+      "end_time": "0001-01-01T00:00:00Z",
+      "latency": 0,
+      "duration": 0,
+      "error_type": "Race Condition Error",
+      "error_message": "concurrent unsynchronized access to the shared queue",
+      "has_error": true
+    },
+    {
+      "task_id": "edge-1-task-1",
+      "task_type": "max",
+      "list_payload": [
+        -33,
+        -31,
+        -40,
+        -36,
+        -83,
+        -75,
+        -63,
+        31,
+        18
+      ],
+      "int_result": 31,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:41:03.418809+05:30",
+      "end_time": "2026-03-07T22:41:03.418809+05:30",
+      "latency": 7433100,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-4",
+      "task_type": "min",
+      "list_payload": [
+        -67,
+        -21,
+        4,
+        -7,
+        33
+      ],
+      "int_result": -67,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4222054+05:30",
+      "end_time": "2026-03-07T22:41:03.4222054+05:30",
+      "latency": 492400,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-2",
+      "task_type": "max",
+      "list_payload": [
+        39
+      ],
+      "int_result": 39,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:41:03.4222054+05:30",
+      "end_time": "2026-03-07T22:41:03.4222054+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-3",
+      "task_type": "sort",
+      "list_payload": [
+        -18,
+        63,
+        77,
+        68,
+        38,
+        -63,
+        61,
+        62
+      ],
+      "list_result": [
+        -63,
+        -18,
+        38,
+        61,
+        62,
+        63,
+        68,
+        77
+      ],
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:41:03.422894+05:30",
+      "end_time": "2026-03-07T22:41:03.422894+05:30",
+      "latency": 688600,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-4",
+      "task_type": "factorial",
+      "int_result": 1,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:41:03.4260028+05:30",
+      "end_time": "2026-03-07T22:41:03.4260028+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    }
+  ]
+}

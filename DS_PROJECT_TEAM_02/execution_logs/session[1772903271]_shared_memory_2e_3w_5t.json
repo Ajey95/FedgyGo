@@ -1,0 +1,176 @@
+{
+  "session_id": "1772903271",
+  "model": "Shared Memory Model",
+  "timestamp": "2026-03-07T22:37:51+05:30",
+  "config": {
+    "NumEdgeNodes": 2,
+    "NumTasksEach": 5,
+    "NumFogWorkers": 3,
+    "FogHost": "localhost",
+    "FogPort": 8081,
+    "AggregatorHost": "localhost",
+    "AggregatorPort": 8082,
+    "RedisAddr": "localhost:6379",
+    "Verbose": false,
+    "BaseSeed": 1772903269165351600,
+    "FaultInjectionRate": 0.15
+  },
+  "metrics": {
+    "TotalTasks": 10,
+    "CompletedTasks": 6,
+    "ErrorTasks": 4,
+    "ErrorRate": 40,
+    "ErrorBreakdown": {
+      "Deadlock Error": 1,
+      "Lost Task Error": 2,
+      "Task Processing Exception": 1
+    },
+    "TotalDuration": 0,
+    "AvgProcessingTime": 0,
+    "AvgLatency": 359600,
+    "Throughput": 319.2372358311873,
+    "MinLatency": 0,
+    "MaxLatency": 1125800,
+    "TotalWallClockTime": 18794800
+  },
+  "results": [
+    {
+      "task_id": "edge-1-task-0",
+      "task_type": "max",
+      "list_payload": [
+        39,
+        47
+      ],
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:37:51.3388766+05:30",
+      "end_time": "0001-01-01T00:00:00Z",
+      "latency": 0,
+      "duration": 0,
+      "error_type": "Deadlock Error",
+      "error_message": "worker crashes while holding a Lock, freezing all other workers",
+      "has_error": true
+    },
+    {
+      "task_id": "edge-1-task-1",
+      "task_type": "factorial",
+      "int_payload": -4,
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:37:51.3429902+05:30",
+      "end_time": "2026-03-07T22:37:51.3429902+05:30",
+      "latency": 0,
+      "duration": 0,
+      "error_type": "Task Processing Exception",
+      "error_message": "factorial undefined for negative number: -4",
+      "has_error": true
+    },
+    {
+      "task_id": "edge-0-task-1",
+      "task_type": "square",
+      "int_payload": 7788,
+      "int_result": 60652944,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:37:51.3437591+05:30",
+      "end_time": "2026-03-07T22:37:51.3437591+05:30",
+      "latency": 768900,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-2",
+      "task_type": "factorial",
+      "int_payload": 13,
+      "int_result": 6227020800,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:37:51.3462798+05:30",
+      "end_time": "2026-03-07T22:37:51.3462798+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-3",
+      "task_type": "max",
+      "list_payload": [
+        -4,
+        -71,
+        23,
+        67,
+        -19
+      ],
+      "int_result": 67,
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:37:51.3462798+05:30",
+      "end_time": "2026-03-07T22:37:51.3462798+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-2",
+      "task_type": "min",
+      "list_payload": [
+        15,
+        -23
+      ],
+      "int_result": -23,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:37:51.3489863+05:30",
+      "end_time": "2026-03-07T22:37:51.3489863+05:30",
+      "latency": 1125800,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-3",
+      "task_type": "sort",
+      "list_payload": [
+        -58,
+        -62,
+        0
+      ],
+      "list_result": [
+        -62,
+        -58,
+        0
+      ],
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:37:51.3489863+05:30",
+      "end_time": "2026-03-07T22:37:51.3489863+05:30",
+      "latency": 1125800,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-4",
+      "task_type": "sort",
+      "list_payload": [
+        11,
+        65,
+        -44,
+        98,
+        -57,
+        96,
+        -15,
+        75,
+        -28
+      ],
+      "list_result": [
+        -57,
+        -44,
+        -28,
+        -15,
+        11,
+        65,
+        75,
+        96,
+        98
+      ],
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:37:51.3513252+05:30",
+      "end_time": "2026-03-07T22:37:51.3513252+05:30",
+      "latency": 575500,
+      "duration": 0,
+      "has_error": false
+    }
+  ]
+}

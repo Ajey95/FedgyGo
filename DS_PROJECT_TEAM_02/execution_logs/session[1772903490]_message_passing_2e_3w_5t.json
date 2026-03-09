@@ -1,0 +1,198 @@
+{
+  "session_id": "1772903490",
+  "model": "Message Passing Model (HTTP)",
+  "timestamp": "2026-03-07T22:41:30+05:30",
+  "config": {
+    "NumEdgeNodes": 2,
+    "NumTasksEach": 5,
+    "NumFogWorkers": 3,
+    "FogHost": "localhost",
+    "FogPort": 8081,
+    "AggregatorHost": "localhost",
+    "AggregatorPort": 8082,
+    "RedisAddr": "localhost:6379",
+    "Verbose": false,
+    "BaseSeed": 1772903488574846000,
+    "FaultInjectionRate": 0.15
+  },
+  "metrics": {
+    "TotalTasks": 10,
+    "CompletedTasks": 7,
+    "ErrorTasks": 3,
+    "ErrorRate": 30,
+    "ErrorBreakdown": {
+      "Malformed Message Error": 1,
+      "Result Delivery Failure": 1,
+      "Task Processing Exception": 1
+    },
+    "TotalDuration": 508100,
+    "AvgProcessingTime": 50810,
+    "AvgLatency": 2732280,
+    "Throughput": 200.86601949548194,
+    "MinLatency": 0,
+    "MaxLatency": 5260100,
+    "TotalWallClockTime": 34849100
+  },
+  "results": [
+    {
+      "task_id": "mp-edge-0-task-0",
+      "task_type": "max",
+      "list_payload": [
+        -19,
+        -80,
+        0,
+        20,
+        -48,
+        77,
+        1
+      ],
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7756426+05:30",
+      "end_time": "0001-01-01T00:00:00Z",
+      "latency": 0,
+      "duration": 0,
+      "error_type": "Malformed Message Error",
+      "error_message": "bad JSON/missing fields rejected by the Fog API — 400 Bad Request",
+      "has_error": true
+    },
+    {
+      "task_id": "mp-edge-1-task-0",
+      "task_type": "max",
+      "list_payload": [
+        81,
+        -11,
+        16,
+        93,
+        -72,
+        22
+      ],
+      "int_result": 93,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7756426+05:30",
+      "end_time": "2026-03-07T22:41:30.7756426+05:30",
+      "latency": 2112200,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-1-task-1",
+      "task_type": "min",
+      "list_payload": [
+        20,
+        13,
+        -23
+      ],
+      "int_result": -23,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7791633+05:30",
+      "end_time": "2026-03-07T22:41:30.7791633+05:30",
+      "latency": 2999300,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-0-task-1",
+      "task_type": "factorial",
+      "int_payload": -2,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7840683+05:30",
+      "end_time": "2026-03-07T22:41:30.7840683+05:30",
+      "latency": 4366100,
+      "duration": 0,
+      "error_type": "Task Processing Exception",
+      "error_message": "factorial undefined for negative number: -2",
+      "has_error": true
+    },
+    {
+      "task_id": "mp-edge-1-task-2",
+      "task_type": "max",
+      "list_payload": [
+        78,
+        -11,
+        -69,
+        35,
+        -32,
+        -23,
+        -93,
+        -97,
+        -9,
+        -5
+      ],
+      "int_result": 78,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7862842+05:30",
+      "end_time": "2026-03-07T22:41:30.7862842+05:30",
+      "latency": 5260100,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-1-task-3",
+      "task_type": "prime",
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7926631+05:30",
+      "end_time": "2026-03-07T22:41:30.7931712+05:30",
+      "latency": 3704100,
+      "duration": 508100,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-0-task-2",
+      "task_type": "min",
+      "list_payload": [
+        -20,
+        -73,
+        -81,
+        -6
+      ],
+      "int_result": -81,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7931712+05:30",
+      "end_time": "2026-03-07T22:41:30.7931712+05:30",
+      "latency": 4195600,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-1-task-4",
+      "task_type": "square",
+      "int_payload": 5857,
+      "int_result": 34304449,
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7961185+05:30",
+      "end_time": "2026-03-07T22:41:30.7961185+05:30",
+      "latency": 2947300,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-0-task-3",
+      "task_type": "prime",
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.7991897+05:30",
+      "end_time": "2026-03-07T22:41:30.7991897+05:30",
+      "latency": 1738100,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "mp-edge-0-task-4",
+      "task_type": "min",
+      "list_payload": [
+        -100,
+        -20,
+        50,
+        -55,
+        96
+      ],
+      "processed_by": "fog-worker@port8081",
+      "start_time": "2026-03-07T22:41:30.8031608+05:30",
+      "end_time": "0001-01-01T00:00:00Z",
+      "latency": 0,
+      "duration": 0,
+      "error_type": "Result Delivery Failure",
+      "error_message": "worker computed result but aggregator was unreachable",
+      "has_error": true
+    }
+  ]
+}

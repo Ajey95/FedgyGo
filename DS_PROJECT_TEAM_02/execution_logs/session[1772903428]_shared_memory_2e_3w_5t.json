@@ -1,0 +1,167 @@
+{
+  "session_id": "1772903428",
+  "model": "Shared Memory Model",
+  "timestamp": "2026-03-07T22:40:28+05:30",
+  "config": {
+    "NumEdgeNodes": 2,
+    "NumTasksEach": 5,
+    "NumFogWorkers": 3,
+    "FogHost": "localhost",
+    "FogPort": 8081,
+    "AggregatorHost": "localhost",
+    "AggregatorPort": 8082,
+    "RedisAddr": "localhost:6379",
+    "Verbose": false,
+    "BaseSeed": 1772903426049160700,
+    "FaultInjectionRate": 0.15
+  },
+  "metrics": {
+    "TotalTasks": 10,
+    "CompletedTasks": 9,
+    "ErrorTasks": 1,
+    "ErrorRate": 10,
+    "ErrorBreakdown": {
+      "Lost Task Error": 1
+    },
+    "TotalDuration": 0,
+    "AvgProcessingTime": 0,
+    "AvgLatency": 0,
+    "Throughput": 484.7805829217187,
+    "MinLatency": 0,
+    "MaxLatency": 0,
+    "TotalWallClockTime": 18565100
+  },
+  "results": [
+    {
+      "task_id": "edge-1-task-0",
+      "task_type": "prime",
+      "int_payload": 2,
+      "bool_result": true,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:40:28.2203326+05:30",
+      "end_time": "2026-03-07T22:40:28.2203326+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-0",
+      "task_type": "square",
+      "int_payload": 7136,
+      "int_result": 50922496,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:40:28.2203326+05:30",
+      "end_time": "2026-03-07T22:40:28.2203326+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-1",
+      "task_type": "square",
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:40:28.2216901+05:30",
+      "end_time": "2026-03-07T22:40:28.2216901+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-1",
+      "task_type": "sort",
+      "list_payload": [
+        48,
+        -51,
+        27,
+        95,
+        74,
+        -86,
+        -34,
+        39
+      ],
+      "list_result": [
+        -86,
+        -51,
+        -34,
+        27,
+        39,
+        48,
+        74,
+        95
+      ],
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:40:28.2231391+05:30",
+      "end_time": "2026-03-07T22:40:28.2231391+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-2",
+      "task_type": "sort",
+      "list_payload": [
+        52,
+        4,
+        85,
+        -34,
+        34
+      ],
+      "list_result": [
+        -34,
+        4,
+        34,
+        52,
+        85
+      ],
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:40:28.2258745+05:30",
+      "end_time": "2026-03-07T22:40:28.2258745+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-4",
+      "task_type": "factorial",
+      "int_result": 1,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:40:28.2285784+05:30",
+      "end_time": "2026-03-07T22:40:28.2285784+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-1-task-3",
+      "task_type": "square",
+      "processed_by": "fog-worker-0",
+      "start_time": "2026-03-07T22:40:28.2285784+05:30",
+      "end_time": "2026-03-07T22:40:28.2285784+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-3",
+      "task_type": "factorial",
+      "int_result": 1,
+      "processed_by": "fog-worker-1",
+      "start_time": "2026-03-07T22:40:28.2306728+05:30",
+      "end_time": "2026-03-07T22:40:28.2306728+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    },
+    {
+      "task_id": "edge-0-task-4",
+      "task_type": "prime",
+      "int_payload": 856,
+      "processed_by": "fog-worker-2",
+      "start_time": "2026-03-07T22:40:28.2351932+05:30",
+      "end_time": "2026-03-07T22:40:28.2351932+05:30",
+      "latency": 0,
+      "duration": 0,
+      "has_error": false
+    }
+  ]
+}
